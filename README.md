@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi, I'm Paula Karlen 👋
 
-<!--
-**paulakar/paulakar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Automation & Infrastructure Engineer  
+AI Workflows · Backend APIs · Cloud Systems
 
-Here are some ideas to get you started:
+Systems engineer with 10+ years of experience in infrastructure, production environments, and automation.  
+I specialize in building backend services, AI-powered workflows, and scalable integrations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech Stack
+
+**Backend**
+- Node.js
+- Express
+- REST APIs
+- PostgreSQL
+
+**Automation**
+- n8n
+- API integrations
+- Webhooks
+- AI conversational agents
+
+**Infrastructure**
+- Linux
+- Azure
+- DigitalOcean
+- NGINX
+- Incident management
+
+## 🚀 Featured Projects
+
+**Reservalo — SaaS Booking Platform**
+- Reservation management system
+- Google authentication
+- Node.js backend
+- PostgreSQL database
+
+**AI WhatsApp Automation Agent**
+- Automated conversational workflows
+- API integrations
+- AI-generated responses
+- Built with n8n
+
+**Backend API Platform**
+- REST API
+- authentication and roles
+- PostgreSQL
+
+## 🌐 Connect with me
+
+- LinkedIn
+- Email
